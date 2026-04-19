@@ -1,0 +1,106 @@
+→ Creating directories bin, lib, obj, src, if they don't exist already.
+✓ Directories ready.
+→ Removing old GradingLog.txt and Grades.txt files.
+✓ Grading files cleared.
+→ Examining repo contents.
+✓ Repo contents are correct.
+→ Checking compiler.
+✓ clang detected.
+→ Checking Makefile.
+  -std=c99 found in Makefile.
+  -Wall found in Makefile.
+  -pedantic found in Makefile.
+  -fPIC found in Makefile.
+  -shared found in Makefile.
+✓ All required flags found in Makefile.
+→ Running make.
+  → make  (cwd=/workdir/studentdir)
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/array.c -o obj/array.o
+    mkdir -p lib
+    clang -shared -fPIC obj/array.o -o lib/libarray.so
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/list.c -o obj/list.o
+    mkdir -p lib
+    clang -shared -fPIC obj/list.o -o lib/liblist.so
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/mem.c -o obj/mem.o
+    mkdir -p lib
+    clang -shared -fPIC obj/mem.o -o lib/libmem.so
+    make: *** No rule to make target 'src/test0.c', needed by 'obj/test0.o'.  Stop.
+  ✗ command failed.
+    ->
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/array.c -o obj/array.o
+    mkdir -p lib
+    clang -shared -fPIC obj/array.o -o lib/libarray.so
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/list.c -o obj/list.o
+    mkdir -p lib
+    clang -shared -fPIC obj/list.o -o lib/liblist.so
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/mem.c -o obj/mem.o
+    mkdir -p lib
+    clang -shared -fPIC obj/mem.o -o lib/libmem.so
+    make: *** No rule to make target 'src/test0.c', needed by 'obj/test0.o'.  Stop.
+✘ make failed.
+→ Looking for Makefile outputs.
+✓ make created correct files.
+Creating test programs.
+  → clang -std=c99 -Wall -pedantic -I./.. -I./src ../atest1.c src/array.c ../mem.c -o atest1  (cwd=/workdir/studentdir)
+  ✓ Done.
+  → clang -std=c99 -Wall -pedantic -I./.. -I./src ../atest2.c src/array.c ../mem.c -o atest2  (cwd=/workdir/studentdir)
+  ✓ Done.
+  → clang -std=c99 -Wall -pedantic -I./.. -I./src ../atest3.c src/array.c ../mem.c -o atest3  (cwd=/workdir/studentdir)
+  ✓ Done.
+  → clang -std=c99 -Wall -pedantic -I./.. -I./src ../ltest1.c src/list.c ../mem.c -o ltest1  (cwd=/workdir/studentdir)
+  ✓ Done.
+  → clang -std=c99 -Wall -pedantic -I./.. -I./src ../ltest2.c src/list.c ../mem.c -o ltest2  (cwd=/workdir/studentdir)
+  ✓ Done.
+  → clang -std=c99 -Wall -pedantic -I./.. -I./src ../ltest3.c src/list.c ../mem.c -o ltest3  (cwd=/workdir/studentdir)
+  ✓ Done.
+Running atest1
+  → ./atest1  (cwd=/workdir/studentdir)
+  ✓ Done.
+✓ test program successful.
+Running ltest1
+  → ./ltest1  (cwd=/workdir/studentdir)
+  ✓ Done.
+✓ test program successful.
+Running atest2
+  → ./atest2  (cwd=/workdir/studentdir)
+  ✓ Done.
+✓ test program successful.
+Running ltest2
+  → ./ltest2  (cwd=/workdir/studentdir)
+  ✓ Done.
+✓ test program successful.
+Running atest3
+  → ./atest3  (cwd=/workdir/studentdir)
+  ✓ Done.
+✓ test program successful.
+Running ltest3
+  → ./ltest3  (cwd=/workdir/studentdir)
+  ✓ Done.
+✓ test program successful.
+→ Checking for comments.
+  src/list.c has comments.
+  src/list.h has no comments.
+  src/array.c has comments.
+  src/array.h has no comments.
+✘ Some files missing comments.
+→ Checking indentation.
+  src/list.c's indentation levels are: '', '    ', '        ', '            ', '                '.
+  src/list.c indentation is good.
+  src/list.h's indentation levels are: '', '    '.
+  src/list.h indentation is good.
+  src/array.c's indentation levels are: '', '    ', '        '.
+  src/array.c indentation is good.
+  src/array.h's indentation levels are: '', '    '.
+  src/array.h indentation is good.
+✓ All files have good indentation.
+→ Checking for #ifndef macros in header files.
+  src/util.h is missing.
+✓ All header files have #ifndef exclusions.
+→ Checking for Disclosure in README.md.
+✓ Disclosure found.

@@ -1,0 +1,73 @@
+→ Creating directories bin, lib, obj, src, if they don't exist already.
+✓ Directories ready.
+→ Removing old GradingLog.txt and Grades.txt files.
+✓ Grading files cleared.
+→ Examining repo contents.
+✓ Repo contents are correct.
+→ Checking compiler.
+✓ clang detected.
+→ Checking Makefile.
+  -std=c99 found in Makefile.
+  -Wall found in Makefile.
+  -pedantic found in Makefile.
+  -fPIC found in Makefile.
+  -shared found in Makefile.
+✓ All required flags found in Makefile.
+→ Running make.
+  → make  (cwd=/workdir/studentdir)
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/main.c -o obj/main.o
+    mkdir -p obj
+    clang -std=c99 -Wall -pedantic -fPIC -I./src -c src/util.c -o obj/util.o
+    mkdir -p lib
+    clang -shared -fPIC obj/util.o -o lib/libutil.so
+    mkdir -p bin
+    clang obj/main.o -L./lib -lutil -o bin/a0
+  ✓ Done.
+✓ make ran successfully .
+→ Looking for Makefile outputs.
+✓ make created correct files.
+→ Running executable.
+  → bin/a0  (cwd=/workdir/studentdir)
+    Hello from the library: Goodbye!
+  ✓ Done.
+✓ Executable ran.
+→ Checking output.
+✓ Output matches correct output.
+→ Checking for comments.
+  src/util.c has no comments.
+  src/util.h has no comments.
+  src/main.c has no comments.
+✘ Some files missing comments.
+→ Checking indentation.
+  src/util.c's indentation levels are: '', '\t'.
+  src/util.c indentation is good.
+  src/util.h's indentation levels are: ''.
+  src/util.h indentation is good.
+  src/main.c's indentation levels are: ''.
+  src/main.c indentation is bad.
+✘ Some files have bad indentation.
+→ make clean.
+→ Running make.
+  → make clean  (cwd=/workdir/studentdir)
+    rm -f obj/*.o
+  ✓ Done.
+✓ make ran successfully .
+✓ make clean ran successfully.
+→ Checking files after make clean.
+✓ make clean deleted correct files.
+→ make cleaner.
+→ Running make.
+  → make cleaner  (cwd=/workdir/studentdir)
+    rm -f obj/*.o
+    rm -f lib/*.so bin/a0
+  ✓ Done.
+✓ make ran successfully .
+✓ make cleaner ran successfully.
+→ Checking files after make cleaner.
+✓ make cleaner deleted correct files.
+→ Checking for #ifndef macros in header files.
+  #ifndef found in src/util.h.
+✓ All header files have #ifndef exclusions.
+→ Checking for Disclosure in README.md.
+✓ Disclosure found.
